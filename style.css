@@ -1,0 +1,76 @@
+    * {
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        height: 130px;
+        background-color: black;
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    a {
+        font-size: 20px;
+        color: white;
+        text-decoration: none;
+    }
+
+    a:hover {
+        font-size: 24px;
+        text-decoration: underline;
+    }
+
+    #pages-div {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    #first {
+        height: 500px;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+    #third {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+    }
+
+    #fourth {
+        height: 800px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #fourth1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #fourth2 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #fifth {
+        display: flex;
+
+    }
+
+    #sixth {
+        height: 300px;
+    }
